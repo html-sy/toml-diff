@@ -1,0 +1,23 @@
+[package]
+name = "toml-diff"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+authors = ["html-sy <mufarrizal9@gmail.com>"]
+description = "Fast, zero-dependency semantic diff tool for TOML and JSON configuration files"
+license = "MIT"
+readme = "README.md"
+repository = "https://github.com/html-sy/toml-diff"
+homepage = "https://github.com/html-sy/toml-diff"
+keywords = ["toml", "json", "diff", "cli", "config"]
+categories = ["command-line-utilities", "development-tools", "config"]
+
+[lib]
+name = "toml_diff"
+path = "src/lib.rs"
+
+[[bin]]
+name = "toml-diff"
+path = "src/main.rs"
+
+[dependencies]
